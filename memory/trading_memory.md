@@ -19,7 +19,7 @@ Execution and tripwires: take a partial into the $165 gate if filled on weakness
 
 <!-- ENTRY_END -->
 
-[2026-09-30 | MU | Overweight | pending]
+[2026-09-30 | MU | Overweight | +2.1% | +0.2% | 5d]
 
 DECISION:
 **Rating**: Overweight
@@ -31,6 +31,39 @@ DECISION:
 **Price Target**: 1255.0
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The directional call was barely right: alpha of +0.2% over SPY is statistically noise, so "Overweight" added essentially nothing beyond market beta. The thesis's bear-side caution held: price stalled at the twice-rejected $1,108.72 resistance exactly as feared, confirming that refusing to initiate at $1,097 avoided deploying capital into a rejection zone, while the fundamental section (margins, receivables) was never really tested in a 2% move. The concrete lesson: holding ~9% upside up to the $1,255 target while paying nothing for alpha means the staged-entry structure protected downside but captured no upside either — next analysis should define a time-based trigger for taking a small starter position rather than waiting indefinitely for pullbacks that never fill.
+
+<!-- ENTRY_END -->
+
+[2026-10-22 | MU | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate MU at half of target allocation (~50% of intended weight) in the $849–$885 scale-in zone at the current $877.55. Add the second tranche only on a confirmed daily close above the 50-day SMA (~$984). Hard stop on a closing basis below $849 (30-day low), sized to risk no more than ~1% of the book given ~$50 ATR. First target $1,108 (30-day high), then $1,255 (52-week high) with partial profit-taking; trim to a single small tranche into the December earnings print to control gap risk.
+
+**Investment Thesis**: The Risk Analysts debate netted decisively in favor of constructive-but-cautious exposure. The bull case is verifiable: a transformed net-cash balance sheet ($16.1B debt cut to $6.4B against $26B cash), aggressive deleveraging, ~$29B TTM FCF, tight memory supply (Lam Research constraint commentary, Micron's sold-out HBM output), one of only three global HBM suppliers inside a ~$1T AI capex wave, and a flat-inventory-through-explosive-ramp profile that argues against channel stuffing. Even severe earnings mean-reversion leaves the stock at a mid-single-digit multiple on peak earnings (4.2x forward, PEG 0.16), and the 200-day SMA (~$729) rises far below, keeping the strategic uptrend intact. The bear case is equally credible and dictates sizing discipline: 85% gross margins and 4.5x revenue growth are classic peak-cycle markers (memory troughs historically erase 80–90% of earnings, so "cheap at 4.2x" is partly a peak-margin illusion), receivables growth (~4x YoY) outpacing revenue is a genuine red flag, industry capex is accelerating (supply arriving 12–18 months out), the stock has run ~4.5x off its 52-week low with crowded sell-side consensus, and the tape is broken short-term — price below the falling MACD and the 50-day SMA (~$984), RSI 34.7 with no confirmed divergence, plus an information vacuum from the news-vendor outage weeks before a binary December earnings event in a 2.2-beta name where gaps can blow through stops (making the "1% risk" framing an approximation, not a guarantee). The neutral analyst's arithmetic is the decisive construct: ~$28.55 risk per share to the $849 stop against ~$230 upside to $1,108 is roughly 8:1, and ~13:1 to $1,255 — a structure that bounds regret both ways. From a prior decision (added 2026-09-30, Overweight, +0.2% alpha in 5 days), the lesson is that indefinite pullback-waiting captured no alpha; a time/level-based starter tranche now addresses that. Execution note: the ~3.3% stop distance is under one ATR, so use close-below fills and accept a stop-out as the plan working, not a failure; if the 30-day low breaks, do NOT re-attempt below it — re-engage only post-earnings with verified data. Do not average down below the 200-day SMA (~$729) without a full thesis re-review, as that break invalidates the pullback-not-reversal framing. Key monitors: December gross-margin guidance as the pivotal cycle test, and quarterly receivables growth vs. revenue — a continuing 4x divergence is a trimming trigger.
+
+**Price Target**: 1255.0
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-10-23 | CRWV | Hold | pending]
+
+DECISION:
+**Rating**: Hold
+
+**Executive Summary**: Maintain existing CRWV exposure at neutral-to-half-weight with no new longs ahead of the imminent Q3 earnings print. Use a daily close-based stop below the verified $53.50 low, sized so a 10% gap-through (plausible given the $6.36 ATR, ~11.7% of price) remains a tolerable bruise. Treat the Q3 print as the explicit decision gate, and do not short into weakness either — the fundamentals do not support it.
+
+**Investment Thesis**: The debate nets out genuinely balanced. The bull case is real: revenue doubled YoY to $2.575B/quarter, EBITDA expanded 2.5x to $1,469M, gross margins ~66%, a $9.7B contracted backlog, and the $53.50 floor (30-day/52-week low) has held three tests. The stock fell ~60% from the $141.79 high on no company-specific news — sector-wide AI derisking, not a business breaking. At ~4x TTM sales for 112% growth with a $29.9B market cap, outright avoidance or shorting is not justified. However, the bear's financial-structure critique is the core risk and cannot be dismissed: GAAP operating income worsened to -$49M in the best revenue quarter ever, interest expense ($640M) grew faster than EBITDA (2.4x vs 2.1x), total debt went from $14.6B to $51.6B in twelve months (3.5x), TTM FCF is -$9.1B, D/E is 1,027%, current ratio 0.46, and equity is only ~$5B against $51.6B of debt. This is a financing-dependent growth machine whose equity is the first casualty of any credit-window closure. Technically, the tape offers no bottom-confirmation: RSI pinned sub-31 for seven sessions with no divergence (lower lows, not seller exhaustion), MACD at -7.89 with no curl, and bearishly stacked MAs (50-day $83.27 above 200-day $92.00 well above price) — plus four resistance layers ($64-66 reclaim zone, $66-69 VWMA, $77-80 shelf, $83.27) that have rejected every bounce (Aug $107.73, Sep $99.83 both failed). With 11.7% daily ATR and no verified support beneath $53.50, a full-weight close-based stop is a hope, not a hedge, and pre-positioning into a binary earnings event on a credit-sensitive name is correlated, fat-tailed downside risk. The neutral analyst's framework therefore carries the argument: neither full size into the print (aggressive error) nor zero exposure with a rigid trigger list (conservative error, which risks missing the implied-vol-crush gap past the $64-70 re-entry zone). Decision gate, explicitly: (1) If Q3 shows debt growth decelerating relative to backlog conversion, credible path to positive operating income, and firm deployment timelines — add toward Overweight on a divergent $53.50 retest OR a 10 EMA reclaim near $64 with volume (take the higher trigger, no regret given 112% growth), targeting resistance at $83.27 (50-day SMA) then $93.21 (30-day high). (2) If the print shows softer net-new bookings, deteriorating deployment pace (watch the Lam Research supply-constraint risk), or rising cost of debt — cut immediately to Underweight/Sell; in a financing-dependent name, credit deterioration front-runs the chart. (3) If $53.50 breaks on a closing basis with confirmation — exit regardless of the print's surface quality. Time horizon: through the earnings gate (early November) and 3-6 months under a constructive outcome.
+
+**Price Target**: 83.27
+
+**Time Horizon**: 3-6 months, with the Q3 earnings print in early November as the explicit decision gate
 
 <!-- ENTRY_END -->
 
